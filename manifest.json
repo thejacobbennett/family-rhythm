@@ -1,6 +1,6 @@
 {
   "name": "Bennett Family Rhythm Tracker",
-  "short_name": "Rhythm Tracker",
+  "short_name": "Family Rhythms",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
